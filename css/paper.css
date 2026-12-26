@@ -15,7 +15,7 @@ a,.prose a{color:#141414;text-decoration:underline;text-decoration-thickness:2px
 .btn:hover{background:#141414!important;color:#ffdc24!important}
 .price{display:none}
 .reveal{opacity:1!important;transform:none!important}
-@media(max-width:600px){.top{width:calc(100vw - 40px);padding:14px 0}.top nav{gap:12px;font-size:.94rem}.top nav a:not(.sub):not(.keep){display:none}.top{gap:10px}.top .brand{font-size:1.05rem}.top nav .sub{padding:7px 11px}}
+@media(max-width:600px){.top{width:calc(100vw - 40px);padding:14px 0}.top nav{gap:10px;font-size:.92rem}.top nav a:not(.sub):not(.keep){display:none}.top{gap:10px}.top .brand{font-size:1.02rem}.top nav .sub{padding:7px 9px}}
 .link{color:#141414!important;border-color:#141414}
 .card{background:#fff;border:3px solid #141414;border-radius:0;box-shadow:none;overflow:hidden}
 .card__kicker{color:#5d5d5d!important;letter-spacing:0;text-transform:none;font:600 .95rem/1.4 Archivo,sans-serif}

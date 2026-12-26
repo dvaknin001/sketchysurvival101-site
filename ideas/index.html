@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send me your video idea | Sketchy Survival</title>
+<meta name="description" content="Got a video idea for Sketchy Survival, or want to work together? Send it straight to Dean.">
+<link rel="canonical" href="https://sketchysurvival101.com/ideas/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Send me your video idea">
+<meta property="og:description" content="Got a video idea for Sketchy Survival, or want to work together? Send it straight to Dean.">
+<meta property="og:url" content="https://sketchysurvival101.com/ideas/">
+<meta property="og:image" content="https://sketchysurvival101.com/assets/home/dean-k9.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/home.css">
+<link rel="stylesheet" href="../css/ideas.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="../">Sketchy Survival</a>
+  <nav aria-label="Main">
+    <a href="../#videos">Videos</a>
+    <a href="../free/">Free sheets</a>
+    <a class="keep" href="./" aria-current="page">Send an idea</a>
+    <a class="btn small" href="https://www.youtube.com/@SketchySurvival101?sub_confirmation=1">Subscribe</a>
+  </nav>
+</header>
+
+<main id="main" class="ask">
+  <div>
+    <h1>Got a video idea?<br><span class="sign">Send it to me.</span></h1>
+    <p class="lead">It goes straight to my email.</p>
+    <p>For example:</p>
+    <ul class="hand">
+      <li>Something your grandparents did to stay warm</li>
+      <li>An old trick you want me to check</li>
+      <li>Something you built that worked, or didn't</li>
+    </ul>
+    <p>You can also just email me at <a href="mailto:hello@sketchysurvival101.com">hello@sketchysurvival101.com</a></p>
+  </div>
+
+  <form id="f" action="mailto:hello@sketchysurvival101.com" method="post" enctype="text/plain">
+    <fieldset>
+      <legend>What is it?</legend>
+      <label class="pick"><input type="radio" name="kind" value="Video idea" checked><span>Video idea</span></label>
+      <label class="pick"><input type="radio" name="kind" value="Work together"><span>Work together</span></label>
+      <label class="pick"><input type="radio" name="kind" value="Found a mistake"><span>Found a mistake</span></label>
+    </fieldset>
+    <label for="who">Your name <small>(you can skip this)</small></label>
+    <input id="who" name="name" type="text" maxlength="60" autocomplete="name">
+    <label for="msg" id="msgl">What's your idea?</label>
+    <textarea id="msg" name="message" rows="7" maxlength="1500" required aria-describedby="tip"></textarea>
+    <p id="tip" class="tip">Have a photo or a link? Add it to the email before you send it.</p>
+    <button class="btn" type="submit">Write my email</button>
+    <p class="tip">This opens your email with everything filled in. Then you hit send.</p>
+
+    <div id="more" class="more" hidden tabindex="-1">
+      <p><strong>Your email didn't open?</strong> Try one of these.</p>
+      <p class="actions"><a id="gm" class="btn small" target="_blank" rel="noopener" href="https://mail.google.com/">Open in Gmail</a><button id="cp" class="btn small" type="button">Copy my message</button></p>
+      <p id="said" class="tip" role="status"></p>
+    </div>
+  </form>
+
+  <p class="fine">I can't answer everyone. If you send me an idea, you're okay with me making a video about it. This page doesn't save what you type.</p>
+</main>
+
+<footer>
+  <p class="f-brand">Sketchy Survival</p>
+  <nav aria-label="Social"><a href="https://www.youtube.com/@SketchySurvival101">YouTube</a><a href="https://www.tiktok.com/@sketchysurvival101">TikTok</a><a href="https://www.instagram.com/sketchysurvival">Instagram</a></nav>
+  <nav aria-label="Legal"><a href="../contact.html">Contact</a><a href="../disclosure.html">Affiliate disclosure</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a></nav>
+  <p class="note">For education and entertainment. Use your own judgment, and never burn anything in a closed space.</p>
+</footer>
+<script>
+(function(){
+  var TO='hello@sketchysurvival101.com',$=function(i){return document.getElementById(i)},f=$('f'),e=encodeURIComponent;
+  var ask={'Video idea':"What's your idea?",'Work together':'What do you have in mind?','Found a mistake':"What's wrong, and where did you read the right answer?"};
+  function kind(){return f.querySelector('input[name=kind]:checked').value}
+  function parts(){var n=$('who').value.trim();return{s:kind()+(n?' from '+n:''),b:$('msg').value.trim()+(n?'\n\n'+n:'')}}
+  function links(){var p=parts();$('gm').href='https://mail.google.com/mail/?view=cm&fs=1&to='+e(TO)+'&su='+e(p.s)+'&body='+e(p.b);return'mailto:'+TO+'?subject='+e(p.s)+'&body='+e(p.b.replace(/\n/g,'\r\n'))}
+  f.addEventListener('change',function(){$('msgl').textContent=ask[kind()];links()});
+  f.addEventListener('input',links);
+  $('msg').addEventListener('input',function(){this.setCustomValidity('')});
+  f.addEventListener('submit',function(v){
+    v.preventDefault();
+    if(!$('msg').value.trim()){$('msg').setCustomValidity('Write your message first.');$('msg').reportValidity();return}
+    var u=links();$('more').hidden=false;location.href=u;
+  });
+  $('cp').addEventListener('click',function(){
+    var p=parts(),t='To: '+TO+'\nSubject: '+p.s+'\n\n'+p.b,ok=function(){$('said').textContent='Copied. Paste it into an email to '+TO},no=function(){$('said').textContent='Copying is blocked here. Email me at '+TO};
+    navigator.clipboard?navigator.clipboard.writeText(t).then(ok,no):no();
+  });
+})();
+</script>
+</body>
+</html>
