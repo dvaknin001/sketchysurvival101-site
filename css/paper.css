@@ -1,20 +1,21 @@
 @import url(bars.css);
 /* Loaded after style.css. Turns the old dark pages into the same whiteboard look as the front page. */
-:root{--bg:#fbfbf8;--bg-2:#eef3f9;--bg-3:#fff;--bg-4:#f3f1e6;--ink:#141414;--ink-soft:#3d3d3d;--muted:#5d5d5d;--line:#d9d7cc;--line-2:#141414;--yellow:#ffdc24;--accent:#ffdc24;--ink-shadow:transparent;--radius:0;--radius-sm:0;--panel-border:3px solid #141414;--panel-shadow:none;--shadow:none;--f-head:"Archivo",system-ui,sans-serif;--f-body:"Archivo",system-ui,sans-serif}
+:root{--bg:var(--pg);--bg-2:var(--tint);--bg-3:var(--cd);--bg-4:var(--tint);--ink:var(--tx);--ink-soft:var(--sf);--muted:var(--sf);--line:var(--ed);--line-2:var(--ed);--yellow:var(--ac);--accent:var(--ac);--ink-shadow:transparent;--radius:0;--radius-sm:0;--panel-border:3px solid var(--ed);--panel-shadow:none;--shadow:none;--f-head:"Archivo",system-ui,sans-serif;--f-body:"Archivo",system-ui,sans-serif}
 body{font-weight:500}
-.prose a{color:#141414;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
+.prose a{color:var(--tx);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
 :focus-visible{outline:4px solid #2f7fd0;outline-offset:3px}
-.prose>h1,h1,h2,.section h1,.section h2{color:#141414!important;text-shadow:none!important}
-.section--tint,.section--halftone{border-color:#141414;background-image:none}
-.btn,.btn--yellow,.btn--ghost{border-radius:0!important;box-shadow:none!important;border:3px solid #141414!important;color:#141414!important;text-decoration:none}
-.btn:hover{background:#141414!important;color:#ffdc24!important}
+.prose>h1,h1,h2,.section h1,.section h2{color:var(--tx)!important;text-shadow:none!important}
+.section--tint,.section--halftone{border-color:var(--ed);background-image:none}
+.btn,.btn--yellow,.btn--ghost{border-radius:0!important;box-shadow:none!important;border:3px solid var(--ed)!important;color:var(--on)!important;background:var(--ac)!important;text-decoration:none}
+.btn:hover{background:var(--tx)!important;color:var(--pg)!important}
 .price{display:none}
 .reveal{opacity:1!important;transform:none!important}
-.link{color:#141414!important;border-color:#141414}
-.card{background:#fff;border:3px solid #141414;border-radius:0;box-shadow:none;overflow:hidden}
-.card__kicker{color:#5d5d5d!important;letter-spacing:0;text-transform:none;font:600 .95rem/1.4 Archivo,sans-serif}
-.card__title{font:800 1.2rem/1.3 Archivo,sans-serif;text-transform:none;letter-spacing:0;color:#141414}
-.sheet{display:block;border-bottom:3px solid #141414;background:#eee}.sheet img{display:block;width:100%;height:auto}
-.pill,.chip,.tag,.kicker{background:#fff!important;color:#141414!important;border:2px solid #141414!important;border-radius:0!important;box-shadow:none!important;text-shadow:none!important}
+.link{color:var(--tx)!important;border-color:var(--ed)}
+.card{background:var(--cd);border:3px solid var(--ed);border-radius:0;box-shadow:none;overflow:hidden}
+.card__kicker{color:var(--sf)!important;letter-spacing:0;text-transform:none;font:600 .95rem/1.4 Archivo,sans-serif}
+.card__title{font:800 1.2rem/1.3 Archivo,sans-serif;text-transform:none;letter-spacing:0;color:var(--tx)}
+.sheet{display:block;border-bottom:3px solid var(--ed);background:var(--tint)}.sheet img{display:block;width:100%;height:auto}
+.pill,.chip,.tag,.kicker{background:var(--cd)!important;color:var(--tx)!important;border:2px solid var(--ed)!important;border-radius:0!important;box-shadow:none!important;text-shadow:none!important}
 /* same bigger text and softer corners as the rest of the site */
-body{font-size:1.18rem;line-height:1.65;background:#fff}.prose{max-width:46rem}.btn,.btn--yellow,.btn--ghost{border-radius:12px!important}.card,.pill{border-radius:14px!important}.pill{border-radius:99px!important}.prose h1{font:400 clamp(2.2rem,4.6vw,3.4rem)/1.15 Anton,Impact,sans-serif!important;text-transform:uppercase}
+body{font-size:1.18rem;line-height:1.65;background:var(--pg);color:var(--tx)}.prose{max-width:46rem}.btn,.btn--yellow,.btn--ghost{border-radius:12px!important}.card,.pill{border-radius:14px!important}.pill{border-radius:99px!important}.prose h1{font:400 clamp(2.2rem,4.6vw,3.4rem)/1.15 Anton,Impact,sans-serif!important;text-transform:uppercase}
+.prose strong,.prose h3,.prose li,.callout strong,.lede{color:var(--tx)}

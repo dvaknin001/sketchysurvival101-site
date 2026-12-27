@@ -1,24 +1,33 @@
+/* Day and night colors for the whole site. js/look.js sets data-look="night" from the viewer's own clock. */
+:root{color-scheme:light;--pg:#f6f2e6;--cd:#fffdf7;--tx:#17191c;--sf:#44464a;--ed:#17191c;--ac:#f7cb32;--on:#17191c;--tint:#ebe6d6;--blue:#d3e2ee;--good:#e3edd0;--dark:#17191c;--red:#c8281f}
+:root[data-look=night]{color-scheme:dark;--pg:#10141b;--cd:#1b212b;--tx:#f0ecdf;--sf:#bfc0bd;--ed:#434d5e;--ac:#f2c531;--on:#17191c;--tint:#171c25;--blue:#1c2b3d;--good:#26331d;--dark:#090c11;--red:#c8372e}
 /* The top menu and the bottom of every page. site.css and paper.css both load this. */
-.top{position:sticky;top:0;z-index:20;width:auto;margin:0;padding:0;display:block;background:#fff;border-bottom:3px solid #141414;font:600 1.15rem/1.3 Archivo,system-ui,sans-serif;color:#141414}
+.top{position:sticky;top:0;z-index:20;width:auto;margin:0;padding:0;display:block;background:var(--pg);border-bottom:3px solid var(--ed);font:600 1.15rem/1.3 Archivo,system-ui,sans-serif;color:var(--tx)}
 .top .bar{max-width:1228px;margin:auto;padding:12px 24px;display:flex;align-items:center;gap:14px 26px}
-.top,.top *{box-sizing:border-box}.top a{color:#141414;text-decoration:none}
+.top,.top *{box-sizing:border-box}.top a{color:var(--tx);text-decoration:none}
 .top .brand{font:400 1.7rem/1.1 Anton,Impact,sans-serif;text-transform:uppercase;white-space:nowrap;margin-right:auto}
 .top .wide{display:flex;gap:4px}
 .top .wide a{padding:12px 14px;border-radius:10px;white-space:nowrap}
-.top .wide a:hover,.top .menu nav a:hover{background:#f1efe4}.top [aria-current]{text-decoration:underline;text-decoration-thickness:4px;text-decoration-color:#ffc400;text-underline-offset:7px}
-.top .sub{background:#d3221b;color:#fff;border-radius:10px;padding:12px 18px;font-weight:800;white-space:nowrap}.top .sub:hover{background:#141414}
+.top .wide a:hover,.top .menu nav a:hover{background:var(--tint)}.top [aria-current]{text-decoration:underline;text-decoration-thickness:4px;text-decoration-color:#ffc400;text-underline-offset:7px}
+.top .sub{background:var(--red);color:#fff;border-radius:10px;padding:12px 18px;font-weight:800;white-space:nowrap}.top .sub:hover{background:var(--dark)}
+.look{flex:none;width:50px;height:50px;border-radius:50%;border:3px solid var(--ed);background:var(--cd);color:var(--tx);padding:0;cursor:pointer;display:grid;place-items:center;overflow:hidden}.look:hover{background:var(--ac);color:var(--on)}
+.look svg{width:28px;height:28px;grid-area:1/1;transition:transform .5s cubic-bezier(.3,1.4,.5,1),opacity .3s}.look .moon{transform:translateY(0)}.look .sun{transform:translateY(40px);opacity:0}
+[data-look=night] .look .moon{transform:translateY(-40px);opacity:0}[data-look=night] .look .sun{transform:none;opacity:1}
 .top .menu{display:none;position:relative}
-.top .menu summary{list-style:none;cursor:pointer;background:#141414;color:#fff;border-radius:10px;padding:12px 18px;font-weight:800}.top .menu summary::-webkit-details-marker{display:none}
-.top .menu nav{position:absolute;right:0;top:calc(100% + 12px);width:min(320px,calc(100vw - 32px));max-height:calc(100vh - 90px);overflow:auto;background:#fff;border:3px solid #141414;border-radius:14px;padding:10px;display:grid;box-shadow:0 14px 30px #0003}
-.top .menu nav a{padding:13px 14px;border-radius:8px;font-size:1.2rem}.top .menu nav b{padding:14px 14px 4px;border-top:2px solid #ddd;margin-top:8px;color:#555;font-size:1rem}
-.foot{display:block;border:0;padding:0;background:#141414;color:#fff;font:500 1.1rem/1.5 Archivo,system-ui,sans-serif}
+.top .menu summary{list-style:none;cursor:pointer;background:var(--tx);color:var(--pg);border-radius:10px;padding:12px 18px;font-weight:800}.top .menu summary::-webkit-details-marker{display:none}
+.top .menu nav{position:absolute;right:0;top:calc(100% + 12px);width:min(320px,calc(100vw - 32px));max-height:calc(100vh - 90px);overflow:auto;background:var(--cd);border:3px solid var(--ed);border-radius:14px;padding:10px;display:grid;box-shadow:0 14px 30px #0003}
+.top .menu nav a{padding:13px 14px;border-radius:8px;font-size:1.2rem}.top .menu nav b{padding:14px 14px 4px;border-top:2px solid var(--ed);margin-top:8px;color:var(--sf);font-size:1rem}
+.foot{display:block;border:0;padding:0;background:var(--dark);color:#fff;font:500 1.1rem/1.5 Archivo,system-ui,sans-serif}
 .foot .cols{max-width:1180px;margin:auto;padding:52px 24px 30px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;box-sizing:content-box}
-.foot .cols p{margin:0;max-width:26ch;color:#ddd}.foot .f-brand{font:400 1.9rem/1.2 Anton,Impact,sans-serif;text-transform:uppercase;color:#ffdc24!important;margin-bottom:10px!important}
-.foot nav{display:grid;gap:2px;align-content:start}.foot nav b{color:#ffdc24;margin-bottom:6px}
+.foot .cols p{margin:0;max-width:26ch;color:#ddd}.foot .f-brand{font:400 1.9rem/1.2 Anton,Impact,sans-serif;text-transform:uppercase;color:var(--ac)!important;margin-bottom:10px!important}
+.foot nav{display:grid;gap:2px;align-content:start}.foot nav b{color:var(--ac);margin-bottom:6px}
 .foot a{color:#fff;text-decoration:none;padding:7px 0}.foot a:hover{text-decoration:underline}
 .foot .note{max-width:1180px;margin:auto;padding:22px 24px 40px;border-top:1px solid #555;color:#ddd;font-size:1.05rem;box-sizing:content-box}.foot .note a{text-decoration:underline;margin-right:14px;white-space:nowrap;display:inline-block}
 :focus-visible{outline:4px solid #2f7fd0;outline-offset:3px}
 @media(max-width:860px){.top .wide{display:none}.top .menu{display:block}.top .bar{gap:10px;padding:10px 16px}.foot .cols{grid-template-columns:1fr 1fr}.foot .cols>div{grid-column:1/-1}}
-@media(max-width:420px){.top .brand{font-size:1.22rem}.top .sub,.top .menu summary{padding:11px;font-size:1rem}.top .bar{gap:8px}}
-@media(max-width:350px){.top .brand{font-size:1.05rem}.top .sub,.top .menu summary{padding:10px 9px;font-size:.95rem}.top .bar{gap:7px;padding:9px 12px}}
+@media(max-width:480px){.top .bar{gap:7px;padding:9px 12px}.top .brand{font-size:1.14rem}.top .sub,.top .menu summary{padding:11px 10px;font-size:.98rem}.look{width:42px;height:42px;border-width:2px}.look svg{width:23px}}
+@media(max-width:374px){.top .bar>.sub{display:none}.top .brand{font-size:1.3rem}}
 @media print{.top,.foot{display:none}}
+/* the whole page fades from day to night, and one page into the next */
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}
+html.swap body,html.swap .top,html.swap .foot,html.swap .item,html.swap .tile,html.swap .card,html.swap .how,html.swap .band,html.swap .head,html.swap .hero{transition:background-color .6s,color .6s,border-color .6s}}

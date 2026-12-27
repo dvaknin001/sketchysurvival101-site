@@ -3,7 +3,7 @@
 .ask h1{font-size:clamp(2.5rem,4.6vw,4rem)}
 .hand{list-style:none;padding:0;margin:0 0 1.4em;font:400 1.6rem/1.35 "Patrick Hand",cursive}
 .hand li{padding:10px 0;border-bottom:2px solid var(--ink)}
-form{background:#fff;border:var(--line);padding:clamp(20px,3vw,34px)}
+form{background:var(--cd);border:var(--line);padding:clamp(20px,3vw,34px)}
 fieldset{border:0;padding:0;margin:0 0 22px;display:flex;flex-wrap:wrap;gap:10px}
 legend{padding:0}
 legend,form>label{font-weight:800;margin-bottom:8px;display:block}
@@ -11,12 +11,12 @@ small{font-weight:500;color:var(--soft);font-size:1rem}
 .pick{position:relative;cursor:pointer}
 .pick input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
 .pick span{display:block;border:var(--line);padding:9px 14px;font-weight:600;line-height:1.3}
-.pick input:checked+span{background:var(--yel);font-weight:800}
+.pick input:checked+span{color:var(--on);background:var(--yel);font-weight:800}
 .pick input:focus-visible+span{outline:4px solid #2f7fd0;outline-offset:3px}
 input[type=text],textarea{width:100%;font:500 1.125rem/1.5 Archivo,system-ui,sans-serif;color:var(--ink);background:var(--board);border:var(--line);border-radius:0;padding:12px 14px;margin:0 0 20px;display:block}
 textarea{resize:vertical;margin-bottom:8px}
 .tip{font-size:1rem;line-height:1.45;color:var(--soft);margin:0 0 18px}
-button.btn{font-family:inherit;font-size:1.125rem;color:var(--ink);cursor:pointer;border-radius:0;margin-bottom:12px}button.btn:hover{color:var(--yel)}
+button.btn{font-family:inherit;font-size:1.125rem;color:var(--on);cursor:pointer;border-radius:0;margin-bottom:12px}button.btn:hover{color:var(--yel)}
 .more{border-top:var(--line);padding-top:18px}.more p{margin-bottom:10px}.more .actions{margin:0 0 8px;gap:12px}.more .btn{margin:0;font-size:1.05rem}
 form>:last-child,.more>:last-child{margin-bottom:0}
 .fine{grid-column:1/-1;font-size:1rem;color:var(--soft);max-width:none;margin:0}
