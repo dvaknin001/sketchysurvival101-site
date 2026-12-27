@@ -42,16 +42,12 @@
 </script>
 </head>
 <body>
-<header class="top">
+<header class="top"><div class="bar">
   <a class="brand" href="../">Sketchy Survival</a>
-  <nav aria-label="Main">
-    <a href="../#videos">Videos</a>
-    <a class="keep" href="../gear/">Gear</a>
-    <a href="../free/">Free sheets</a>
-    <a class="keep" href="../ideas/">Ideas</a>
-    <a class="sub" href="https://www.youtube.com/@SketchySurvival101?sub_confirmation=1">Subscribe</a>
-  </nav>
-</header>
+  <nav class="wide" aria-label="Main"><a href="../#topics">Videos</a><a href="../gear/">Gear</a><a href="../free/">Free sheets</a><a href="../ideas/">Ideas</a></nav>
+  <a class="sub" href="https://www.youtube.com/@SketchySurvival101?sub_confirmation=1">Subscribe</a>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="../#topics">Videos</a><a href="../gear/">Gear</a><a href="../free/">Free sheets</a><a href="../ideas/">Ideas</a><b>Topics</b><a href="../warm/">Stay warm</a><a href="../cool/">Stay cool</a><a href="../water/">Clean water</a><a href="../power/">Power outage</a><a href="../food/">Food without a fridge</a><a href="../safe/">Stay safe</a></nav></details>
+</div></header>
 
 <main class="section">
   <article class="container prose">
@@ -122,10 +118,13 @@
 </main>
 
 <footer class="foot">
-  <p class="f-brand">Sketchy Survival</p>
-  <nav aria-label="Social"><a href="https://www.youtube.com/@SketchySurvival101">YouTube</a><a href="https://www.tiktok.com/@sketchysurvival101">TikTok</a><a href="https://www.instagram.com/sketchysurvival">Instagram</a></nav>
-  <nav aria-label="Legal"><a href="../contact.html">Contact</a><a href="../disclosure.html">Affiliate disclosure</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a></nav>
-  <p class="note">Some links on this site are affiliate links. If you buy through them, I may earn a small commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
+  <div class="cols">
+    <div><p class="f-brand">Sketchy Survival</p><p>Old ideas, real numbers, drawn on a whiteboard by Dean.</p></div>
+    <nav aria-label="Topics"><b>Topics</b><a href="../warm/">Stay warm</a><a href="../cool/">Stay cool</a><a href="../water/">Clean water</a><a href="../power/">Power outage</a><a href="../food/">Food without a fridge</a><a href="../safe/">Stay safe</a></nav>
+    <nav aria-label="Site"><b>The site</b><a href="../gear/">Gear</a><a href="../free/">Free sheets</a><a href="../ideas/">Send an idea</a><a href="../contact.html">Contact</a></nav>
+    <nav aria-label="Social"><b>Follow</b><a href="https://www.youtube.com/@SketchySurvival101">YouTube</a><a href="https://www.tiktok.com/@sketchysurvival101">TikTok</a><a href="https://www.instagram.com/sketchysurvival">Instagram</a></nav>
+  </div>
+  <p class="note">For education and entertainment. Use your own judgment, and never burn anything in a closed space. <a href="../disclosure.html">Affiliate disclosure</a> <a href="../privacy.html">Privacy</a> <a href="../terms.html">Terms</a></p>
 </footer>
 <script>var t=document.querySelector('.nav-toggle'),m=document.getElementById('menu');t&&t.addEventListener('click',function(){var o=m.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');});</script>
 </body>

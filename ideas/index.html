@@ -16,21 +16,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;800&family=Patrick+Hand&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/home.css">
+<link rel="stylesheet" href="../css/site.css">
 <link rel="stylesheet" href="../css/ideas.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top">
+<header class="top"><div class="bar">
   <a class="brand" href="../">Sketchy Survival</a>
-  <nav aria-label="Main">
-    <a href="../#videos">Videos</a>
-    <a class="keep" href="../gear/">Gear</a>
-    <a href="../free/">Free sheets</a>
-    <a class="keep" href="./" aria-current="page">Ideas</a>
-    <a class="btn small" href="https://www.youtube.com/@SketchySurvival101?sub_confirmation=1">Subscribe</a>
-  </nav>
-</header>
+  <nav class="wide" aria-label="Main"><a href="../#topics">Videos</a><a href="../gear/">Gear</a><a href="../free/">Free sheets</a><a href="../ideas/" aria-current=page>Ideas</a></nav>
+  <a class="sub" href="https://www.youtube.com/@SketchySurvival101?sub_confirmation=1">Subscribe</a>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="../#topics">Videos</a><a href="../gear/">Gear</a><a href="../free/">Free sheets</a><a href="../ideas/" aria-current=page>Ideas</a><b>Topics</b><a href="../warm/">Stay warm</a><a href="../cool/">Stay cool</a><a href="../water/">Clean water</a><a href="../power/">Power outage</a><a href="../food/">Food without a fridge</a><a href="../safe/">Stay safe</a></nav></details>
+</div></header>
 
 <main id="main" class="ask">
   <div>
@@ -70,11 +66,14 @@
   <p class="fine">I can't answer everyone. If you send me an idea, you're okay with me making a video about it. This page doesn't save what you type.</p>
 </main>
 
-<footer>
-  <p class="f-brand">Sketchy Survival</p>
-  <nav aria-label="Social"><a href="https://www.youtube.com/@SketchySurvival101">YouTube</a><a href="https://www.tiktok.com/@sketchysurvival101">TikTok</a><a href="https://www.instagram.com/sketchysurvival">Instagram</a></nav>
-  <nav aria-label="Legal"><a href="../contact.html">Contact</a><a href="../disclosure.html">Affiliate disclosure</a><a href="../privacy.html">Privacy</a><a href="../terms.html">Terms</a></nav>
-  <p class="note">For education and entertainment. Use your own judgment, and never burn anything in a closed space.</p>
+<footer class="foot">
+  <div class="cols">
+    <div><p class="f-brand">Sketchy Survival</p><p>Old ideas, real numbers, drawn on a whiteboard by Dean.</p></div>
+    <nav aria-label="Topics"><b>Topics</b><a href="../warm/">Stay warm</a><a href="../cool/">Stay cool</a><a href="../water/">Clean water</a><a href="../power/">Power outage</a><a href="../food/">Food without a fridge</a><a href="../safe/">Stay safe</a></nav>
+    <nav aria-label="Site"><b>The site</b><a href="../gear/">Gear</a><a href="../free/">Free sheets</a><a href="../ideas/">Send an idea</a><a href="../contact.html">Contact</a></nav>
+    <nav aria-label="Social"><b>Follow</b><a href="https://www.youtube.com/@SketchySurvival101">YouTube</a><a href="https://www.tiktok.com/@sketchysurvival101">TikTok</a><a href="https://www.instagram.com/sketchysurvival">Instagram</a></nav>
+  </div>
+  <p class="note">For education and entertainment. Use your own judgment, and never burn anything in a closed space. <a href="../disclosure.html">Affiliate disclosure</a> <a href="../privacy.html">Privacy</a> <a href="../terms.html">Terms</a></p>
 </footer>
 <script>
 (function(){

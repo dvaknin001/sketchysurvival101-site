@@ -22,16 +22,12 @@
 <link rel="stylesheet" href="/css/paper.css">
 </head>
 <body>
-<header class="top">
+<header class="top"><div class="bar">
   <a class="brand" href="/">Sketchy Survival</a>
-  <nav aria-label="Main">
-    <a href="/#videos">Videos</a>
-    <a class="keep" href="/gear/">Gear</a>
-    <a href="/free/">Free sheets</a>
-    <a class="keep" href="/ideas/">Ideas</a>
-    <a class="sub" href="https://www.youtube.com/@SketchySurvival101?sub_confirmation=1">Subscribe</a>
-  </nav>
-</header>
+  <nav class="wide" aria-label="Main"><a href="/#topics">Videos</a><a href="/gear/">Gear</a><a href="/free/">Free sheets</a><a href="/ideas/">Ideas</a></nav>
+  <a class="sub" href="https://www.youtube.com/@SketchySurvival101?sub_confirmation=1">Subscribe</a>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="/#topics">Videos</a><a href="/gear/">Gear</a><a href="/free/">Free sheets</a><a href="/ideas/">Ideas</a><b>Topics</b><a href="/warm/">Stay warm</a><a href="/cool/">Stay cool</a><a href="/water/">Clean water</a><a href="/power/">Power outage</a><a href="/food/">Food without a fridge</a><a href="/safe/">Stay safe</a></nav></details>
+</div></header>
 <main class="section">
   <div class="container lost">
     <svg class="stick" viewBox="0 0 100 134" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A worried stick figure in a cap, lost in the dark"><rect x="2" y="2" width="96" height="130" rx="14" fill="#f7f6f1" stroke="#111317" stroke-width="3"/><path d="M50 64v38M50 76l-20 16M50 76l20 16M50 102l-14 24M50 102l14 24" stroke="#111317" stroke-width="3.5" stroke-linecap="round" fill="none"/><circle cx="50" cy="40" r="25" fill="#ffffff" stroke="#111317" stroke-width="3.5"/><path d="M27 36c-1-15 9-24 23-24s24 9 23 24z" fill="#3b3e44" stroke="#111317" stroke-width="3"/><path d="M71 33l15 3-15 4" fill="#3b3e44" stroke="#111317" stroke-width="3" stroke-linejoin="round"/><path d="M28 36l-3 8 6-4 1 7 4-9" fill="#111317"/><circle cx="41" cy="40" r="7" fill="#fff" stroke="#111317" stroke-width="2.5"/><circle cx="59" cy="40" r="7" fill="#fff" stroke="#111317" stroke-width="2.5"/><circle cx="42" cy="42" r="2.6" fill="#111317"/><circle cx="58" cy="42" r="2.6" fill="#111317"/><path d="M33 31l10-4M67 31l-10-4" stroke="#111317" stroke-width="3" stroke-linecap="round"/><ellipse cx="50" cy="56" rx="5" ry="4" fill="#e0675a" stroke="#111317" stroke-width="2.5"/><path d="M74 40c3 4 4 6 2 8s-5 0-4-3z" fill="#6cc7ff" stroke="#111317" stroke-width="1.5"/></svg>
@@ -47,10 +43,13 @@
   </div>
 </main>
 <footer class="foot">
-  <p class="f-brand">Sketchy Survival</p>
-  <nav aria-label="Social"><a href="https://www.youtube.com/@SketchySurvival101">YouTube</a><a href="https://www.tiktok.com/@sketchysurvival101">TikTok</a><a href="https://www.instagram.com/sketchysurvival">Instagram</a></nav>
-  <nav aria-label="Legal"><a href="/contact.html">Contact</a><a href="/disclosure.html">Affiliate disclosure</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav>
-  <p class="note">Some links on this site are affiliate links. If you buy through them, I may earn a small commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
+  <div class="cols">
+    <div><p class="f-brand">Sketchy Survival</p><p>Old ideas, real numbers, drawn on a whiteboard by Dean.</p></div>
+    <nav aria-label="Topics"><b>Topics</b><a href="/warm/">Stay warm</a><a href="/cool/">Stay cool</a><a href="/water/">Clean water</a><a href="/power/">Power outage</a><a href="/food/">Food without a fridge</a><a href="/safe/">Stay safe</a></nav>
+    <nav aria-label="Site"><b>The site</b><a href="/gear/">Gear</a><a href="/free/">Free sheets</a><a href="/ideas/">Send an idea</a><a href="/contact.html">Contact</a></nav>
+    <nav aria-label="Social"><b>Follow</b><a href="https://www.youtube.com/@SketchySurvival101">YouTube</a><a href="https://www.tiktok.com/@sketchysurvival101">TikTok</a><a href="https://www.instagram.com/sketchysurvival">Instagram</a></nav>
+  </div>
+  <p class="note">For education and entertainment. Use your own judgment, and never burn anything in a closed space. <a href="/disclosure.html">Affiliate disclosure</a> <a href="/privacy.html">Privacy</a> <a href="/terms.html">Terms</a></p>
 </footer>
 <script>var t=document.querySelector('.nav-toggle'),m=document.getElementById('menu');t&&t.addEventListener('click',function(){var o=m.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');});</script>
 </body>
